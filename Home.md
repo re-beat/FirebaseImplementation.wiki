@@ -86,7 +86,7 @@ Pada game ini akan diimplementasikan fitur-fitur sebagai berikut
  <th>Desc</th>
 </tr>
 <tr>
- <td>Platform/td>
+ <td>Platform</td>
  <td>Android Mobile</td>
 </tr>
 <tr>
@@ -94,3 +94,38 @@ Pada game ini akan diimplementasikan fitur-fitur sebagai berikut
  <td>C#</td>
 </tr>
 </table>
+
+## 3. Technical Feature
+
+### 3.1 Getting gold by tap
+
+Player bisa menambah koin mereka dengan cara melakukan tap pada layar. Untuk membuat fitur ini dibuat sebuah object yang diberi asset coin, gambar coin dibuat berputar pada sumbu z agar terlihat lebih menarik. Kemudian object coin tersebut diberi sebuah object bernama tap area yang dibuat transparan, area ini yang akan ditap oleh player untuk mendapatkan coin
+
+### 3.2 Getting gold passively
+
+Player bisa mendapatkan koin secara pasive. Setiap detik player akan mendapatkan koin sejumlah yang telah ditentukan, jumlah koin yang didapatkan player setiap detik bisa ditambah dengan cara membeli item yang akan meningkatkan passive coin dari player. Untuk membuat fitur ini digunakan fungsi Time.unscaledDeltaTime dan fungsi akan digunakan untuk mengupdate jumlah koin setiap 1 detik
+
+### 3.3 Upgrade item
+
+Player bisa membeli item yang akan membantu player untuk mengumpulkan koin lebih mudah untuk selanjutnya. beberapa item ini adalah penambahan koin passive , pembelian karyawan, dan penambahan koin dari tapping. Setelah player membeli item, player bisa meningkatkan performa dari item tersebut dengan cara mengupgrade dengan harga yang lebih mahal. ada beberapa fungsi yang perlu dibuat untuk mengimplementasikan fitur ini. Yang petama adalah UnlockResource, fungsi ini akan mengunlock resource yang sudah dibeli, jika resource sudah dibeli maka item selanjutnya akan ditampilkan. kemudian fitur upgrade, fitur ini digunakan untuk mengupgrade item yang telah dibeli pada fitur unlockresource
+
+### 3.4 Penyimpanan data
+Penyimpanan data bisa dilakukan secara local ataupun online, penyimpanan online akan disimpan pada database firebase yang akan dibuat. Beberapa data yang perlu disimpan adalah jumlah gold dan item yang telah dibeli. ada beberapa fungsi yang akan dibuat pada fitur ini
+* fungsi save untuk menyimpan file json 
+* fungsi load yang akan digunakan untuk mengambil data pada file json yang berisi progress dari player.
+* Pembuatan sebuah scene baru sebgai halaman loading untuk menunggu proses pemngambilan data
+* masukan fungsi update data pada beberapa fungsi di GameManager yang melakukan update pada koin dan item.
+* Melakukan setup pada proses database firebase
+* mengimport sdk dari firebase ke dalam project
+* membuat fungsi loadfromcloud dan fungsi untuk upload data ke cloud
+
+
+## 4 Technical Design
+
+### 4.1 Class Diagram
+
+### 4.2 Activity Diagram
+
+## Administrative Data
+
+### 5.1 Database
