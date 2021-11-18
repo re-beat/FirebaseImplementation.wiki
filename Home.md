@@ -123,7 +123,7 @@ Penyimpanan data bisa dilakukan secara local ataupun online, penyimpanan online 
 ## 4 Technical Design
 
 ### 4.1 Class Diagram
-![Class Diagram](https://drive.google.com/file/d/1ucOV1OA32JOAWqdNOP8DsDLvSmClWsSF/view?usp=sharing)
+![Class Diagram](/re-beat/FirebaseImplementation/blob/master/ClassDiagram.drawio(1).png?raw=true)
 [Class Diagram](https://drive.google.com/file/d/1ucOV1OA32JOAWqdNOP8DsDLvSmClWsSF/view?usp=sharing)
 ### 4.2 Activity Diagram
 
