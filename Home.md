@@ -126,7 +126,7 @@ Penyimpanan data bisa dilakukan secara local ataupun online, penyimpanan online 
 ![Class Diagram](/re-beat/FirebaseImplementation/blob/master/ClassDiagram.drawio(1).png?raw=true)
 [Class Diagram](https://drive.google.com/file/d/1ucOV1OA32JOAWqdNOP8DsDLvSmClWsSF/view?usp=sharing)
 ### 4.2 Activity Diagram
-
+![Activity Diagram](/re-beat/FirebaseImplementation/blob/master/Flowchart.drawio.png?raw=true)
 ## Administrative Data
 
 ### 5.1 Database
