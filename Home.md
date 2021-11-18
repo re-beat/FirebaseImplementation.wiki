@@ -130,3 +130,36 @@ Penyimpanan data bisa dilakukan secara local ataupun online, penyimpanan online 
 ## Administrative Data
 
 ### 5.1 Database
+`<table>
+<tr>
+ <th>Item</th>
+ <th>Value</th>
+ <th>Note</th>
+</tr>
+<tr>
+ <td>Domain name</td>
+ <td>Console.firebase.google.com</td>
+ <td></td>
+</tr>
+<tr>
+ <td>server username</td>
+ <td>incrementalgame-c201f</td>
+ <td></td>
+</tr>
+<tr>
+ <td>server password</td>
+ <td>password</td>
+ <td></td>
+</tr>
+<tr>
+ <td>email</td>
+ <td>11181061@student.itk.ac.id</td>
+ <td></td>
+</tr>
+
+<tr>
+ <td>password</td>
+ <td></td>
+ <td></td>
+</tr>
+</table>`
