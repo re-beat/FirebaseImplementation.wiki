@@ -124,6 +124,7 @@ Penyimpanan data bisa dilakukan secara local ataupun online, penyimpanan online 
 
 ### 4.1 Class Diagram
 ![Class Diagram](https://drive.google.com/file/d/1ucOV1OA32JOAWqdNOP8DsDLvSmClWsSF/view?usp=sharing)
+[Class Diagram](https://drive.google.com/file/d/1ucOV1OA32JOAWqdNOP8DsDLvSmClWsSF/view?usp=sharing)
 ### 4.2 Activity Diagram
 
 ## Administrative Data
